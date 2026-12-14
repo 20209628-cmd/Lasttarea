@@ -1,0 +1,16 @@
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlEstudiantes.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlEstudiantes.AssemblyInfoInputs.cache
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlEstudiantes.AssemblyInfo.cs
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlEstudiantes.csproj.CoreCompileInputs.cache
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\bin\Debug\net10.0\ControlEstudiantes.exe
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\bin\Debug\net10.0\ControlEstudiantes.deps.json
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\bin\Debug\net10.0\ControlEstudiantes.runtimeconfig.json
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\bin\Debug\net10.0\ControlEstudiantes.runtimeconfig.dev.json
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\bin\Debug\net10.0\ControlEstudiantes.dll
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\bin\Debug\net10.0\ControlEstudiantes.pdb
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlEstudiantes.dll
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\refint\ControlEstudiantes.dll
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlEstudiantes.pdb
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlEstudiantes.genruntimeconfig.cache
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ref\ControlEstudiantes.dll
+D:\Proyectos\New folder\ControlEstudiantes\ControlEstudiantes\obj\Debug\net10.0\ControlE.07176342.Up2Date

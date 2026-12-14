@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos\\New folder\\ControlEstudiantes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\estudiantedistancia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\estudiantedistancia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\grupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\grupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\estudiantepresencial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\estudiantepresencial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|d:\\proyectos\\new folder\\controlestudiantes\\controlestudiantes\\operationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC81247-A279-4301-9ED6-7B036FE253DB}|ControlEstudiantes\\ControlEstudiantes.csproj|solutionrelative:controlestudiantes\\operationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 136,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Docente.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Docente.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\Docente.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Docente.cs",
+              "RelativeToolTip": "ControlEstudiantes\\Docente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:10:48.268Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Asignatura.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Asignatura.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\Asignatura.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Asignatura.cs",
+              "RelativeToolTip": "ControlEstudiantes\\Asignatura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:10:06.257Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Grupo.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Grupo.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\Grupo.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Grupo.cs",
+              "RelativeToolTip": "ControlEstudiantes\\Grupo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:08:35.843Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EstudianteDistancia.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\EstudianteDistancia.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\EstudianteDistancia.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\EstudianteDistancia.cs",
+              "RelativeToolTip": "ControlEstudiantes\\EstudianteDistancia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:08:08.61Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EstudiantePresencial.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\EstudiantePresencial.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\EstudiantePresencial.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\EstudiantePresencial.cs",
+              "RelativeToolTip": "ControlEstudiantes\\EstudiantePresencial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:07:39.256Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Estudiante.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\Estudiante.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Estudiante.cs",
+              "RelativeToolTip": "ControlEstudiantes\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:06:52.867Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Calificacion.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Calificacion.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\Calificacion.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Calificacion.cs",
+              "RelativeToolTip": "ControlEstudiantes\\Calificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:06:09.131Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OperationResult.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\OperationResult.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\OperationResult.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\OperationResult.cs",
+              "RelativeToolTip": "ControlEstudiantes\\OperationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:05:05.342Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Program.cs",
+              "RelativeDocumentMoniker": "ControlEstudiantes\\Program.cs",
+              "ToolTip": "D:\\Proyectos\\New folder\\ControlEstudiantes\\ControlEstudiantes\\Program.cs",
+              "RelativeToolTip": "ControlEstudiantes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:02:59.77Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
